@@ -1,0 +1,36 @@
+{
+ "lib": "brotlipy",
+ "top": "brotli",
+ "roots": [
+  "brotli"
+ ],
+ "title": "مكتبة brotlipy — مكتبة brotli للغة APL للغة APL",
+ "funcs": 10,
+ "consts": 3,
+ "mods": [
+  "brotli"
+ ],
+ "dropped_syntax": [],
+ "dropped_unresolved": [],
+ "names_preserved": 3,
+ "names_added": 10,
+ "names_published_name_taken": 0,
+ "published_table": "/tmp/fix/brotlipy_published.json",
+ "func_items": {
+  "بروتلي_خطأ": "brotli.error",
+  "بروتلي_ديكومبريسور": "brotli.Decompressor",
+  "بروتلي_ديكومبريسور_بروسيس": "brotli.Decompressor.process",
+  "بروتلي_ديكومبريسور_كان_اكسيبت_مور_بيانات": "brotli.Decompressor.can_accept_more_data",
+  "بروتلي_ديكومبريسور_هل_فينيشيد": "brotli.Decompressor.is_finished",
+  "بروتلي_كومبريس": "brotli.compress",
+  "بروتلي_كومبريسور": "brotli.Compressor",
+  "بروتلي_كومبريسور_بروسيس": "brotli.Compressor.process",
+  "بروتلي_كومبريسور_فلوش": "brotli.Compressor.flush",
+  "بروتلي_كومبريسور_فينيش": "brotli.Compressor.finish"
+ },
+ "const_items": {
+  "بروتلي_MODE_FONT": "brotli.MODE_FONT",
+  "بروتلي_MODE_TEXT": "brotli.MODE_TEXT",
+  "بروتلي_MODE_جينيريك": "brotli.MODE_GENERIC"
+ }
+}
