@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة brotlipy لـ APL.
 
-مكتبة brotli للغة APL.
+مكتبة brotlipy — مكتبة brotli للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية brotli، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -9,40 +9,30 @@ Python كامل. كل عنصر يشير إلى كائن Python حقيقي في �
 import re
 
 BROTLIPY_FUNCS = {
-    "بروتلي_بروتلي_بروتلي_ينكودير_نمط": "brotli.brotli.BrotliEncoderMode",
-    "بروتلي_بروتلي_خطأ": "brotli.brotli.Error",
-    "بروتلي_بروتلي_ديكومبريس": "brotli.brotli.decompress",
-    "بروتلي_بروتلي_ديكومبريسور": "brotli.brotli.Decompressor",
-    "بروتلي_بروتلي_ديكومبريسور_ديكومبريس": "brotli.brotli.Decompressor.decompress",
-    "بروتلي_بروتلي_ديكومبريسور_فلوش": "brotli.brotli.Decompressor.flush",
-    "بروتلي_بروتلي_ديكومبريسور_فينيش": "brotli.brotli.Decompressor.finish",
-    "بروتلي_بروتلي_كومبريس": "brotli.brotli.compress",
-    "بروتلي_بروتلي_كومبريسور": "brotli.brotli.Compressor",
-    "بروتلي_بروتلي_كومبريسور_فلوش": "brotli.brotli.Compressor.flush",
-    "بروتلي_بروتلي_كومبريسور_فينيش": "brotli.brotli.Compressor.finish",
-    "بروتلي_بروتلي_كومبريسور_كومبريس": "brotli.brotli.Compressor.compress",
+    "بروتلي_خطأ": "brotli.error",
+    "بروتلي_ديكومبريسور": "brotli.Decompressor",
+    "بروتلي_ديكومبريسور_بروسيس": "brotli.Decompressor.process",
+    "بروتلي_ديكومبريسور_كان_اكسيبت_مور_بيانات": "brotli.Decompressor.can_accept_more_data",
+    "بروتلي_ديكومبريسور_هل_فينيشيد": "brotli.Decompressor.is_finished",
+    "بروتلي_كومبريس": "brotli.compress",
+    "بروتلي_كومبريسور": "brotli.Compressor",
+    "بروتلي_كومبريسور_بروسيس": "brotli.Compressor.process",
+    "بروتلي_كومبريسور_فلوش": "brotli.Compressor.flush",
+    "بروتلي_كومبريسور_فينيش": "brotli.Compressor.finish",
 }
 
 BROTLIPY_CONSTS = {
     "بروتلي_MODE_FONT": "brotli.MODE_FONT",
     "بروتلي_MODE_TEXT": "brotli.MODE_TEXT",
     "بروتلي_MODE_جينيريك": "brotli.MODE_GENERIC",
-    "بروتلي_افتراضي_MODE": "brotli.DEFAULT_MODE",
-    "بروتلي_بروتلي_MODE_FONT": "brotli.brotli.MODE_FONT",
-    "بروتلي_بروتلي_MODE_TEXT": "brotli.brotli.MODE_TEXT",
-    "بروتلي_بروتلي_MODE_جينيريك": "brotli.brotli.MODE_GENERIC",
-    "بروتلي_بروتلي_افتراضي_MODE": "brotli.brotli.DEFAULT_MODE",
-    "بروتلي_بروتلي_بروتلي_ينكودير_نمط_FONT": "brotli.brotli.BrotliEncoderMode.FONT",
-    "بروتلي_بروتلي_بروتلي_ينكودير_نمط_TEXT": "brotli.brotli.BrotliEncoderMode.TEXT",
-    "بروتلي_بروتلي_بروتلي_ينكودير_نمط_جينيريك": "brotli.brotli.BrotliEncoderMode.GENERIC",
 }
 
-IMPORT_MODULES = ['brotli', 'brotli.brotli']
+IMPORT_MODULES = ['brotli']
 IMPORT_CHECK = r"(?<![\w.])(?:brotli)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 BROTLIPY_HELP = [
-    "# brotlipy - مكتبة brotli للغة APL",
+    "# brotlipy - مكتبة brotlipy — مكتبة brotli للغة APL للغة APL",
 ]
 
 _BROTLIPY_TOKEN = re.compile(
