@@ -1,20 +1,20 @@
 {
-  "name": "brotlipy",
-  "package": "brotlipy",
-  "version": "1.0.0",
-  "title": "مكتبة brotlipy — مكتبة brotli للغة APL للغة APL",
-  "description": "مكتبة brotli للغة APL. كلمات عربية للغة APL تلف حزمة brotli.",
-  "entry": "brotlipy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "brotlipy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "brotlipy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-brotlipy"
+ "name": "brotlipy",
+ "package": "brotlipy",
+ "version": "1.0.0",
+ "title": "مكتبة brotlipy للغة APL",
+ "description": "مكتبة brotli للغة APL. كلمات عربية للغة APL تلف حزمة brotli.",
+ "entry": "brotlipy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "brotlipy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "brotlipy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-brotlipy"
 }
